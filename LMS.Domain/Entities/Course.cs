@@ -12,8 +12,8 @@ namespace LMS.Domain.Entities
         public string Title { get; set; }
         public string Description { get; set; }
         public int InstructorId { get; set; }
-        public User Instructor { get; set; }
-        public ICollection<User> Students { get; set; } // Students enrolled in the course
+        public virtual AppUser Instructor { get; set; }       
+        public ICollection<AppUser> Students { get; set; } // Students enrolled in the course
         public ICollection<Course> Courses { get; set; }
 
         public ICollection<Enrollment> Enrollments { get; set; }
